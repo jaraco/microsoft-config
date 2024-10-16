@@ -1,0 +1,12 @@
+[user]
+	name = Jason R. Coombs
+	email = coombsjason@microsoft.com
+
+[commit]
+	gpgSign = false
+
+[tag]
+	gpgSign = false
+
+[url "https://msazure@dev.azure.com/msazure/One/_git/"]
+	insteadOf = mso://
