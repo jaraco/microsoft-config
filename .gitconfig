@@ -1,6 +1,6 @@
 [user]
 	name = Jason R. Coombs
-	email = coombsjason@microsoft.com
+	email = jaraco@microsoft.com
 
 [commit]
 	gpgSign = false
