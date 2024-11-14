@@ -1,0 +1,17 @@
+$schema: "1.0"
+name: "devbox-customization"
+tasks:
+  - name: winget
+    parameters:
+      package: Microsoft.VisualStudioCode
+  - name: winget
+    parameters:
+      package: Vercel.Hyper
+  - name: choco
+    parameters:
+      package: Python
+  - name: git-clone
+    description: Clone InMem
+    parameters:
+      repositoryUrl: https://msazure@dev.azure.com/msazure/One/_git/Mgmt-LogAnalytics-IngestionService
+      directory: \Repos\InMem
