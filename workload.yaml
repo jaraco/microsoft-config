@@ -14,4 +14,4 @@ tasks:
     description: Clone InMem
     parameters:
       repositoryUrl: https://msazure@dev.azure.com/msazure/One/_git/Mgmt-LogAnalytics-IngestionService
-      directory: \Repos\InMem
+      directory: \repos\InMem
