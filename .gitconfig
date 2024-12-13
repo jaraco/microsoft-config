@@ -17,3 +17,10 @@
 [core]
 	# workaround for Dev Box defaulting to passthrough
 	autocrlf = true
+
+# credentials as they appeared magically on Dev Box
+[credential "azrepos:org/msazure"]
+	azureAuthority = https://login.microsoftonline.com/72f988bf-86f1-41af-91ab-2d7cd011db47
+	username = jaraco@microsoft.com
+[credential "azrepos:org/mseng"]
+	username = jaraco@microsoft.com
