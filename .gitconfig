@@ -13,3 +13,7 @@
 
 [include]
 	path = ../pipeline-tools/.gitconfig
+
+[core]
+	# workaround for Dev Box defaulting to passthrough
+	autocrlf = true
