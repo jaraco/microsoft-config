@@ -8,8 +8,14 @@
 [tag]
 	gpgSign = false
 
-[url "https://msazure@dev.azure.com/msazure/One/_git/"]
+[url "https://dev.azure.com/msazure/One/_git/"]
 	insteadOf = ado://
+
+[url "https://dev.azure.com/msazure/One/_git/"]
+	insteadOf = one://
+
+[url "https://mseng.visualstudio.com/Domino/_git/"]
+	insteadOf = dmo://
 
 [include]
 	path = ../pipeline-tools/.gitconfig
