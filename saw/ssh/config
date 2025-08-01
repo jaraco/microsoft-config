@@ -1,0 +1,4 @@
+Host jaracosaves
+    Hostname jaracosaves.blob.core.windows.net
+    User jaracosaves.root.jaraco
+    IdentityFile ~/.ssh/id_rsa
