@@ -1,0 +1,8 @@
+schemaVersion: 0.0.1
+isProduction: false
+accountableOwners:
+  service: bc19b148-0cb4-415e-b13d-f987c71beca4
+routing:
+  defaultAreaPath:
+    org: msazure
+    path: One\AEP\Obs\Pipeline\LegacyLAIngestion
