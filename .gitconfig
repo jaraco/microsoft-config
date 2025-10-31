@@ -18,7 +18,7 @@
 	insteadOf = dmo://
 
 [include]
-	path = ../pipeline-tools/.gitconfig
+	path = ../../pipeline-tools/.gitconfig
 
 # credentials as they appeared magically on Dev Box
 [credential "azrepos:org/msazure"]
