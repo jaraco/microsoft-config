@@ -1,7 +1,0 @@
-repositories:
-  - name: jaraco-config
-    permissions:
-      - identity: jaraco@microsoft.com
-        allow:
-          - BypassPoliciesWhenPushing
-               comment: This is Jason's private repo; no review needed.
