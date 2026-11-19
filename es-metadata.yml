@@ -1,7 +1,9 @@
 schemaVersion: 0.0.1
 isProduction: false
 accountableOwners:
-  service: bc19b148-0cb4-415e-b13d-f987c71beca4
+  directOwners:
+    - jaraco@microsoft.com
+    - dtennant@microsoft.com
 routing:
   defaultAreaPath:
     org: msazure
